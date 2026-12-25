@@ -9,7 +9,7 @@
 <p align="center">
   <a href="https://siyrian.com">SIYRIAN</a> &nbsp; ✦ &nbsp;
   <a href="https://github.com/Siyrian">GitHub Organization</a> &nbsp; ✦ &nbsp;
-  <a href="https://x.com/SiyrisSoul">X</a>
+  <a href="https://x.com/siyris_">X</a>
 </p>
 
 ---
